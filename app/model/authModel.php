@@ -2,7 +2,7 @@
 
 require_once dirname (__DIR__). '/core/database.php';
 
-function getAllUtilisateur(string $email):array {
+function getAllUtilisateurByEmail(string $email):array {
 
 $db = connexionDB();
 
